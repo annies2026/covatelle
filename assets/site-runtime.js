@@ -1,3 +1,38 @@
+/* Announcements: once per active browsing visit, shared between tabs. */
+(()=>{
+ if(window.CVAnnouncementVisit)return;
+ const seenKey='cv-announcement-visit-seen-v3', activeKey='cv-announcement-active-v3', globalKey='cv-announcement-shown-v3';
+ const gate='cv-announcement-visit-gate-v3', presence='cv-announcement-visit-active-v3';
+ const id=Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+ const read=(store,k)=>{try{return window[store].getItem(k)}catch{return null}};
+ const write=(store,k,v)=>{try{window[store].setItem(k,v)}catch{}};
+ let seen=read('sessionStorage',seenKey)==='1', live=false, release=null, heartbeat=null, ready;
+ const mark=()=>{seen=true;write('sessionStorage',seenKey,'1')};
+ const locks=typeof navigator.locks?.request==='function'&&typeof navigator.locks?.query==='function';
+ function peers(){try{const a=JSON.parse(read('localStorage',activeKey)||'{}');return Object.fromEntries(Object.entries(a).filter(([k,t])=>k!==id&&Date.now()-t<120000))}catch{return {}}}
+ function pulse(){write('localStorage',activeKey,JSON.stringify({...peers(),[id]:Date.now()}))}
+ function fallbackStart(){const other=Object.keys(peers()).length>0;if(!other&&!seen)write('localStorage',globalKey,'0');if(seen||read('localStorage',globalKey)==='1'){mark();write('localStorage',globalKey,'1')}pulse();heartbeat=setInterval(pulse,15000);}
+ function start(){if(live)return ready;live=true;ready=(async()=>{
+   if(locks){try{await navigator.locks.request(gate,async()=>{
+     if(!live)return;
+     const held=(await navigator.locks.query()).held||[];
+     const other=held.some(x=>x.name===presence);
+     if(!other&&!seen)write('localStorage',globalKey,'0');
+     if(seen||read('localStorage',globalKey)==='1'){mark();write('localStorage',globalKey,'1')}
+     await new Promise((resolve,reject)=>{navigator.locks.request(presence,{mode:'shared'},()=>{resolve();return new Promise(r=>{release=r;if(!live)r()})}).catch(reject)});
+   });return}catch{}}
+   if(live)fallbackStart();
+ })();return ready;}
+ async function claim(){await start();if(!live||seen)return false;
+   const take=()=>{if(!live||seen)return false;if(read('localStorage',globalKey)==='1'){mark();return false}mark();write('localStorage',globalKey,'1');return true};
+   if(locks){try{return await navigator.locks.request(gate,take)}catch{}}
+   return take();
+ }
+ function stop(){live=false;if(release){release();release=null}if(heartbeat){clearInterval(heartbeat);heartbeat=null;write('localStorage',activeKey,JSON.stringify(peers()))}}
+ window.addEventListener('storage',e=>{if(e.key===globalKey&&e.newValue==='1'&&live)mark()});
+ window.addEventListener('pagehide',stop);window.addEventListener('pageshow',()=>{if(!live)start()});
+ window.CVAnnouncementVisit={claim};start();
+})();
 (()=>{
  if(window.CVBiteFinished)return;
  // Shopping and reservation routes must never wait for the decorative intro.
