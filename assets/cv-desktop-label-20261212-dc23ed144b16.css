@@ -1,1 +1,30 @@
-@media(min-width:1001px){.newshop .nameplate{background-image:url("../assets/shop/label-desktop.webp")!important;background-size:100% 100%!important;height:auto!important;aspect-ratio:2016/480;}.newshop .nameplate b{margin-left:10%!important;margin-top:3%!important;max-width:72%!important;color:#80521c!important;}}
+/* COVATELLE responsive ribbon nameplates: original artwork, no stretching. */
+body.cv-unified .newshop .product .nameplate{
+  position:absolute!important;left:50%!important;bottom:0!important;transform:translateX(-50%)!important;
+  width:88%!important;height:auto!important;aspect-ratio:2016 / 480;
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:0!important;
+  padding:2.9% 9% 0 15%!important;box-sizing:border-box!important;
+  background:transparent url("shop/label-desktop.webp") center / contain no-repeat!important;
+  z-index:2;pointer-events:none;
+}
+body.cv-unified .newshop .product .nameplate b{
+  display:block!important;width:100%;max-width:100%!important;margin:0!important;
+  color:#80521c!important;text-align:center!important;font:700 clamp(8px,.91cqw,15px)/1.06 Georgia,serif!important;
+  overflow-wrap:normal!important;white-space:normal!important;text-shadow:0 1px #fff7e9;
+}
+body.cv-unified .newshop .product .nameplate .cv-cookie-shelf-price{
+  display:block;color:#80521c;font:700 clamp(7px,.75cqw,12px)/1 system-ui,sans-serif!important;margin:1px 0 0;
+}
+body.cv-unified[data-category="3"] .newshop .product .nameplate b{font-size:clamp(7px,.77cqw,13px)!important}
+@media(max-width:1000px){
+ body.cv-unified .newshop .product .nameplate{width:94%!important;aspect-ratio:2048 / 682;background-image:url("shop/label.webp")!important;padding:4% 9% 0 16%!important;}
+ body.cv-unified .newshop .product .nameplate b{font-size:clamp(7px,1.3cqw,12px)!important;}
+ body.cv-unified[data-category="3"] .newshop .product .nameplate b{font-size:clamp(6px,1.15cqw,11px)!important}
+ body.cv-unified .newshop .product .nameplate .cv-cookie-shelf-price{font-size:clamp(6px,1.05cqw,10px)!important;}
+}
+@media(max-width:620px){
+ body.cv-unified .newshop .product .nameplate{width:100%!important;}
+ body.cv-unified .newshop .product .nameplate b{font-size:clamp(7px,2.05cqw,10px)!important;}
+ body.cv-unified[data-category="3"] .newshop .product .nameplate b{font-size:clamp(6px,1.7cqw,9px)!important;}
+ body.cv-unified .newshop .product .nameplate .cv-cookie-shelf-price{font-size:clamp(6px,1.5cqw,8px)!important;}
+}

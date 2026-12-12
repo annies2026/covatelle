@@ -10,4 +10,4 @@
  function go(url){let target=new URL(url,CVLocation.href);CVLocation.href=target.href}
  window.CV={key,pages,readCart,writeCart,go};
  document.addEventListener('click',e=>{let a=e.target.closest('a[data-cv-nav]');if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&e.button===0){e.preventDefault();window.CV.go(a.getAttribute('href'))}});
- function load(){const home=CVLocation.pathname.endsWith('/index.html');const ready=()=>{if(home&&parent.CVBiteFinished&&!parent.CVBiteFinished()){setTimeout(ready,80);return}window.dispatchEvent(new CustomEvent('cv-page-ready'));window.dispatchEvent(new CustomEvent('cv-loader-dismissed',{detail:{completed:home}}));};setTimeout(ready,30)} load();})();
+ function load(){const home=CVLocation.pathname.endsWith('/index.html');const ready=()=>{if(window.CVBiteFinished&&!window.CVBiteFinished()){setTimeout(ready,80);return}window.dispatchEvent(new CustomEvent('cv-page-ready'));window.dispatchEvent(new CustomEvent('cv-loader-dismissed',{detail:{completed:home}}));};setTimeout(ready,30)} load();})();
