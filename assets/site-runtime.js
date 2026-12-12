@@ -1,5 +1,18 @@
 (()=>{
  if(window.CVBiteFinished)return;
+ // Shopping and reservation routes must never wait for the decorative intro.
+ // Accept .html, extensionless, trailing slash, and legacy hash routes.
+ const routeName=value=>{let path=String(value||'').split(/[?#]/)[0];try{path=decodeURIComponent(path)}catch{}return (path.split('/').filter(Boolean).pop()||'index').toLowerCase().replace(/\.html?$/,'')};
+ const page=routeName(location.pathname);
+ const fastRoutes=new Set(['cake','cakes','cheesecake','cheesecakes','chiffon','cookie','cookies','cupcake','cupcakes','bread','breads','signature','masterpiece','masterpieces','catering','covatelle-catering','mini-cakes','create-cake','gift-boxes','featured-product','configure','checkout','order','orders','my-order','my-orders','pricelist']);
+ let legacy='';if(location.hash.startsWith('#page=')){try{legacy=routeName(decodeURIComponent(location.hash.slice(6)))}catch{}}
+ const collectionTitle=/\b(?:cakes?|cheesecakes?|chiffon|cookies?|cupcakes?|breads?|signature|masterpieces?)\s+collection\b|\b(?:quick reserve|checkout|complete pricelist)\b/i.test(document.title||'');
+ const params=new URLSearchParams(location.search);
+ if(fastRoutes.has(page)||fastRoutes.has(legacy)||collectionTitle||document.body?.hasAttribute('data-category')||params.get('checkout')==='1'){
+  document.documentElement.classList.remove('cv-bite-active');
+  window.CVBiteFinished=()=>true;
+  return;
+ }
  let done=false, layer, started=false; window.CVBiteFinished=()=>done;
  const css=document.createElement('style');css.textContent=`html.cv-bite-active::before{content:'';position:fixed;inset:0;z-index:2147482999;background:#fff5f8 url('assets/home-v2/marble-desktop.webp') center/cover no-repeat}html.cv-bite-active{overflow:hidden}#cvBiteLoader{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;background:#fff5f8 url('assets/home-v2/marble-desktop.webp') center/cover no-repeat;transition:opacity .25s}#cvBiteLoader img{width:min(74vw,340px,55dvh);height:auto;object-fit:contain;animation:cvBiteIn 2.8s ease-out both!important}@keyframes cvBiteIn{from{transform:scale(.88)}to{transform:scale(1.03)}}@media(max-width:800px){html.cv-bite-active::before,#cvBiteLoader{background-image:url('assets/home-v2/marble-mobile.webp')}}`;
  document.head.append(css);document.documentElement.classList.add('cv-bite-active');
@@ -26,7 +39,7 @@ function createCVMusic(resolve,season){
  const update=()=>{for(const b of controls){if(!b.isConnected){controls.delete(b);continue}const on=!a.paused&&!muted;const title=muted?'Enable background music':on?'Mute background music':mediaHold?'Background music paused for video':'Tap to play background music';b.title=title;b.setAttribute('aria-label',title);b.setAttribute('aria-pressed',String(on));b.classList.toggle('is-muted',!on)}};
  function play(){if(muted||mediaHold||document.hidden||pending||!a.paused)return;pending=true;try{const p=a.play();Promise.resolve(p).then(()=>{if(muted||mediaHold||document.hidden)a.pause()}).catch(()=>{}).finally(()=>{pending=false;update()})}catch{pending=false;update()}}
  function toggle(){if(!a.paused&&!muted){muted=true;a.pause()}else{muted=false;play()}try{localStorage.setItem('cv-music-muted',muted?'1':'0')}catch{}update()}
- function bind(d){const nav=d.querySelector('header.top nav, .storehead nav:last-child, .top nav');if(nav&&!d.querySelector('.cv-music')){const b=d.createElement('button');b.type='button';b.className='header-link icon-link cv-music';b.innerHTML='<i class="fas fa-music" aria-hidden="true"></i>';nav.insertBefore(b,nav.lastElementChild);b.addEventListener('click',toggle);controls.add(b);update()}
+ function bind(d){const nav=d.querySelector('header.top nav, .storehead nav:last-child, .top nav');if(nav&&!d.querySelector('.cv-music')){const b=d.createElement('button');b.type='button';b.className='header-link icon-link cv-music';b.innerHTML='<i class="fas fa-music" aria-hidden="true"></i>';nav.append(b);b.addEventListener('click',toggle);controls.add(b);update()}
  if(d.__cvMusicBound)return;d.__cvMusicBound=true;
  const gesture=e=>{if(e.target?.closest?.('.cv-music'))return;if(e.isTrusted)play()};
  // Click/touchend runs synchronously within a browser-approved activation.
