@@ -67,3 +67,14 @@ html body header.top nav > :is(#cartbtn,.header-link.order,.cv-shop-now) .cv-qui
 `;document.head.append(style);})();
 
 (()=>{const mobile=matchMedia('(max-width:800px)');function apply(){for(const e of document.querySelectorAll('header.top nav .cv-quick-label')){if(!e.dataset.fullLabel)e.dataset.fullLabel=e.textContent||'';e.textContent=mobile.matches?'':e.dataset.fullLabel;e.style.setProperty('display',mobile.matches?'none':'inline','important');}}document.addEventListener('DOMContentLoaded',apply,{once:true});if(mobile.addEventListener)mobile.addEventListener('change',apply);else mobile.addListener(apply);})();
+
+/* Desktop quick actions: use the same icons as mobile, with readable labels. */
+(()=>{const style=document.createElement('style');style.textContent=`
+@media(min-width:801px){
+html body header.top nav > :is(#cartbtn,.header-link.order,.cv-shop-now) i.cv-quick-icon{display:inline-block!important;visibility:visible!important;position:static!important;width:16px!important;height:16px!important;min-width:16px!important;flex:none!important;margin:0!important;padding:0!important;background:currentColor!important;color:inherit!important;mask-size:contain!important;mask-repeat:no-repeat!important;mask-position:center!important;-webkit-mask-size:contain!important;-webkit-mask-repeat:no-repeat!important;-webkit-mask-position:center!important;clip-path:none!important;transform:none!important;}
+html body header.top nav > :is(#cartbtn,.header-link.order,.cv-shop-now) i.cv-quick-icon::before,html body header.top nav > :is(#cartbtn,.header-link.order,.cv-shop-now) i.cv-quick-icon::after{content:none!important;}
+html body header.top nav > :is(#cartbtn,.header-link.order,.cv-shop-now) .cv-quick-label{visibility:visible!important;white-space:nowrap!important;background:transparent!important;color:inherit!important;font:inherit!important;line-height:1.15!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-width:0!important;height:auto!important;}
+html body header.top nav > :is(#cartbtn,.header-link.order) i.cv-quick-icon{mask-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M9%203a3%203%200%200%201%206%200h3a3%203%200%200%201%203%203v15a3%203%200%200%201-3%203H6a3%203%200%200%201-3-3V6a3%203%200%200%201%203-3h3zm3-1.5a1.5%201.5%200%201%200%200%203%201.5%201.5%200%200%200%200-3zM7%208h10v2H7zm0%205h2v2H7zm4%200h6v2h-6zm-4%205h2v2H7zm4%200h6v2h-6z'/%3E%3C/svg%3E");}
+html body header.top nav > .cv-shop-now i.cv-quick-icon{mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M7 7V5a5 5 0 0 1 10 0v2h4l2 16H1L3 7zm2 0h6V5a3 3 0 0 0-6 0zM7 10a1 1 0 1 0 2 0 1 1 0 0 0-2 0zm8 0a1 1 0 1 0 2 0 1 1 0 0 0-2 0z'/%3E%3C/svg%3E");}
+}
+`;document.head.append(style);})();
