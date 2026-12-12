@@ -1,0 +1,11 @@
+.git
+.git/
+.github/
+.gitignore
+.assetsignore
+.wrangler/
+node_modules/
+wrangler.jsonc
+README.txt
+*.zip
+*.rar
