@@ -1,0 +1,482 @@
+[
+  {
+    "id": "cv_amethyst",
+    "name": "AMETHYST",
+    "cat": "Cheesecakes",
+    "desc": "A velvety ube cheesecake adorned with delicate desiccated coconut, offering an enchanting blend of purple yam and tropical sweetness.",
+    "price": 799,
+    "img": "cv_amethyst",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_luna",
+    "name": "LUNA",
+    "cat": "Cheesecakes",
+    "desc": "A heavenly blueberry cheesecake with a smooth, creamy texture and a delightful balance of sweet and tangy blueberries.",
+    "price": 799,
+    "img": "cv_luna",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_eclipse",
+    "name": "ECLIPSE",
+    "cat": "Cheesecakes",
+    "desc": "An indulgent chocolate cheesecake complemented by luscious cherries, capturing the mysterious elegance of rich cocoa.",
+    "price": 849,
+    "img": "cv_eclipse",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_ivory",
+    "name": "IVORY",
+    "cat": "Cheesecakes",
+    "desc": "A classic vanilla cheesecake with a silky texture and delicate sweetness, embodying purity and timeless elegance.",
+    "price": 749,
+    "img": "cv_ivory",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_sol",
+    "name": "SOL",
+    "cat": "Cheesecakes",
+    "desc": "A radiant mango cheesecake elegantly surrounded by almonds, combining tropical sweetness with a delightful nutty crunch.",
+    "price": 799,
+    "img": "cv_sol",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_scarlet",
+    "name": "SCARLET",
+    "cat": "Cheesecakes",
+    "desc": "An enchanting strawberry cheesecake with a luscious cherry filling, creating a delightful harmony of fruity sweetness and creaminess.",
+    "price": 849,
+    "img": "cv_scarlet",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_onyx",
+    "name": "ONYX",
+    "cat": "Cheesecakes",
+    "desc": "A decadent cookies-and-cream cheesecake featuring rich chocolate cookie crumbles and irresistibly smooth creaminess.",
+    "price": 799,
+    "img": "cv_onyx",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_jade",
+    "name": "JADE",
+    "cat": "Cheesecakes",
+    "desc": "An exquisite matcha cheesecake crowned with pistachios, offering a sophisticated balance of earthy green tea and nutty richness.",
+    "price": 899,
+    "img": "cv_jade",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_ethernal",
+    "name": "ETHERNAL",
+    "cat": "Cheesecakes",
+    "desc": "Eight signature cheesecake flavors united in one extraordinary masterpiece. A mystical harmony of flavors, timeless elegance, and everlasting indulgence.",
+    "price": 1199,
+    "img": "cv_ethernal",
+    "signature": true,
+    "indicative": true
+  },
+  {
+    "id": "cv_aurora",
+    "name": "AURORA",
+    "cat": "Cakes",
+    "desc": "A radiant mango cake bursting with tropical sweetness, inspired by the warmth and beauty of golden sunshine.",
+    "price": 850,
+    "img": "cv_aurora",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_violet",
+    "name": "VIOLET",
+    "cat": "Cakes",
+    "desc": "An enchanting ube cake with the distinctive richness of purple yam, offering a delicate and irresistible sweetness.",
+    "price": 850,
+    "img": "cv_violet",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_noir",
+    "name": "NOIR",
+    "cat": "Cakes",
+    "desc": "An indulgent cookies-and-cream cake combining rich chocolate cookie crumbles with smooth, delicate creaminess.",
+    "price": 850,
+    "img": "cv_noir",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_royal",
+    "name": "ROYAL",
+    "cat": "Cakes",
+    "desc": "A luxurious chocolate cake surrounded by KitKat bars, crowned with Ferrero Rocher, and elegantly finished with a golden ribbon.",
+    "price": 1450,
+    "img": "cv_royal",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_amber",
+    "name": "AMBER",
+    "cat": "Cakes",
+    "desc": "A delightful carrot cake adorned with mixed nuts around its base, combining comforting sweetness with a delicate nutty crunch.",
+    "price": 950,
+    "img": "cv_amber",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_ruby",
+    "name": "RUBY",
+    "cat": "Cakes",
+    "desc": "An exquisite red velvet cake layered with smooth buttercream and beautifully coated with delicate red velvet sponge crumbs.",
+    "price": 950,
+    "img": "cv_ruby",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_covatelle",
+    "name": "COVATELLÉ",
+    "cat": "Cakes",
+    "desc": "Our signature pink cake adorned with elegant pink ribbons, golden pearls, and delicate gold leaf. A timeless expression of femininity, grace, and luxury.",
+    "price": 1250,
+    "img": "cv_covatelle",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_angel",
+    "name": "ANGEL",
+    "cat": "Cakes",
+    "desc": "A heavenly white cake delicately adorned with pink ribbons, capturing the essence of purity, romance, and understated elegance.",
+    "price": 1150,
+    "img": "cv_angel",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_euphoria",
+    "name": "EUPHORIA",
+    "cat": "Cakes",
+    "desc": "Eight signature cakes beautifully united in one extraordinary masterpiece. A celebration of exquisite flavors, pure bliss, and endless indulgence.",
+    "price": 1499,
+    "img": "cv_euphoria",
+    "signature": true,
+    "indicative": true
+  },
+  {
+    "id": "cv_pearl",
+    "name": "PEARL",
+    "cat": "Chiffon Cakes",
+    "desc": "A classic vanilla chiffon cake with a delicately sweet flavor and an exceptionally light, cloud-like texture.",
+    "price": 420,
+    "img": "cv_pearl",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_rose",
+    "name": "ROSÉ",
+    "cat": "Chiffon Cakes",
+    "desc": "An enchanting strawberry chiffon cake with delicate fruity sweetness and an irresistibly soft, airy texture.",
+    "price": 450,
+    "img": "cv_rose",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_iris",
+    "name": "IRIS",
+    "cat": "Chiffon Cakes",
+    "desc": "A delightful ube chiffon cake infused with the distinctive flavor of purple yam, offering a beautifully light and fluffy indulgence.",
+    "price": 450,
+    "img": "cv_iris",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_emerald",
+    "name": "EMERALD",
+    "cat": "Chiffon Cakes",
+    "desc": "A fragrant pandan chiffon cake with a delicate aroma, subtle sweetness, and an exceptionally soft texture.",
+    "price": 450,
+    "img": "cv_emerald",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_midnight",
+    "name": "MIDNIGHT",
+    "cat": "Chiffon Cakes",
+    "desc": "An exquisite chocolate chiffon cake combining rich cocoa flavor with a beautifully light and airy texture.",
+    "price": 480,
+    "img": "cv_midnight",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_mystic",
+    "name": "MYSTIC",
+    "cat": "Chiffon Cakes",
+    "desc": "An aromatic mocha chiffon cake combining the richness of chocolate with the distinctive aroma of coffee.",
+    "price": 480,
+    "img": "cv_mystic",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_sunkiss",
+    "name": "SUNKISS",
+    "cat": "Chiffon Cakes",
+    "desc": "A radiant orange chiffon cake infused with refreshing citrus flavor and delicate fruity sweetness.",
+    "price": 450,
+    "img": "cv_sunkiss",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_zen",
+    "name": "ZEN",
+    "cat": "Chiffon Cakes",
+    "desc": "An elegant matcha chiffon cake with earthy green tea notes, subtle sweetness, and a beautifully fluffy texture.",
+    "price": 520,
+    "img": "cv_zen",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_nirvana",
+    "name": "NIRVANA",
+    "cat": "Chiffon Cakes",
+    "desc": "Eight signature chiffon flavors beautifully assembled into one heavenly masterpiece. A celebration of delicate flavors, pure harmony, and cloud-like indulgence.",
+    "price": 750,
+    "img": "cv_nirvana",
+    "signature": true,
+    "indicative": true
+  },
+  {
+    "id": "cv_nova",
+    "name": "NOVA",
+    "cat": "Cookies",
+    "desc": "A delightful blueberry lemon cookie combining fruity sweetness with a refreshing hint of citrus.",
+    "price": 75,
+    "img": "cv_nova",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_chocolux",
+    "name": "CHOCOLUX",
+    "cat": "Cookies",
+    "desc": "A classic chocolate chip cookie featuring rich chocolate morsels in every indulgent bite.",
+    "price": 65,
+    "img": "cv_chocolux",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_blush",
+    "name": "BLUSH",
+    "cat": "Cookies",
+    "desc": "An enchanting pink cookie adorned with creamy white chocolate chips, capturing delicate sweetness and feminine elegance.",
+    "price": 75,
+    "img": "cv_blush",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_cosmic",
+    "name": "COSMIC",
+    "cat": "Cookies",
+    "desc": "An irresistible cookies-and-cream cookie infused with rich chocolate cookie crumbles for a delightful balance of flavors.",
+    "price": 75,
+    "img": "cv_cosmic",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_aura",
+    "name": "AURA",
+    "cat": "Cookies",
+    "desc": "An exquisite matcha cookie infused with chocolate chips and elegantly finished with a delicate white chocolate drizzle.",
+    "price": 85,
+    "img": "cv_aura",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_eden",
+    "name": "EDEN",
+    "cat": "Cookies",
+    "desc": "A luxurious pistachio cookie featuring the distinctive nutty richness and delicate sweetness of pistachios.",
+    "price": 95,
+    "img": "cv_eden",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_stardust",
+    "name": "STARDUST",
+    "cat": "Cookies",
+    "desc": "A delightful assortment of bite-sized cookies available in a variety of flavors. Little indulgences crafted to bring extraordinary delight in every bite.",
+    "price": 220,
+    "img": "cv_stardust",
+    "signature": true,
+    "indicative": true
+  },
+  {
+    "id": "cv_holiday",
+    "name": "HOLIDAY",
+    "cat": "Cupcakes",
+    "desc": "A luxurious pink cupcake with a delightful pink filling, elegantly adorned with shimmering gold accents for a touch of festive indulgence.",
+    "price": 105,
+    "img": "cv_holiday",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_sapphire",
+    "name": "SAPPHIRE",
+    "cat": "Cupcakes",
+    "desc": "A delightful blueberry cupcake infused with fruity sweetness, offering a delicate balance of richness and refreshing berry flavor.",
+    "price": 105,
+    "img": "cv_sapphire",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_moonlight",
+    "name": "MOONLIGHT",
+    "cat": "Cupcakes",
+    "desc": "An aromatic coffee cupcake adorned with almonds and finished with a luscious caramel drizzle, creating a sophisticated blend of flavors.",
+    "price": 105,
+    "img": "cv_moonlight",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_cherish",
+    "name": "CHERISH",
+    "cat": "Cupcakes",
+    "desc": "An indulgent chocolate cupcake crowned with pink strawberry frosting, a luscious cherry, and a delicate chocolate drizzle.",
+    "price": 115,
+    "img": "cv_cherish",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_velvet",
+    "name": "VELVET",
+    "cat": "Cupcakes",
+    "desc": "A decadent chocolate cupcake generously adorned with delicate chocolate shavings, offering a rich and irresistible cocoa experience.",
+    "price": 105,
+    "img": "cv_velvet",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_fantasia",
+    "name": "FANTASIA",
+    "cat": "Cupcakes",
+    "desc": "An enchanting collection of seven uniquely designed pink cupcakes, beautifully crafted to celebrate femininity, elegance, and creativity.",
+    "price": 749,
+    "img": "cv_fantasia",
+    "signature": true,
+    "indicative": true
+  },
+  {
+    "id": "cv_clover",
+    "name": "CLOVER",
+    "cat": "Cupcakes",
+    "desc": "An exquisite matcha cupcake adorned with black sesame seeds and delicate gold leaf, combining earthy richness with luxurious elegance.",
+    "price": 115,
+    "img": "cv_clover",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_sunshine",
+    "name": "SUNSHINE",
+    "cat": "Cupcakes",
+    "desc": "A tropical mango cupcake crowned with yellow whipped cream, mango pieces, fresh mint, and toasted desiccated coconut.",
+    "price": 110,
+    "img": "cv_sunshine",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_cloud",
+    "name": "CLOUD",
+    "cat": "Cupcakes",
+    "desc": "A classic plain muffin with delicate sweetness and a soft, tender texture. Simply delightful without frosting, toppings, or filling.",
+    "price": 65,
+    "img": "cv_cloud",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_charm",
+    "name": "CHARM",
+    "cat": "Gift Boxes",
+    "desc": "An elegantly presented cookie gift box, beautifully finished with our signature pink ribbon. A delightful expression of sweetness and thoughtful gifting.",
+    "price": 95,
+    "img": "cv_charm",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_grace",
+    "name": "GRACE",
+    "cat": "Gift Boxes",
+    "desc": "A luxurious cake gift box adorned with an elegant pink ribbon, designed to make every celebration feel extraordinary.",
+    "price": 150,
+    "img": "cv_grace",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_cherie",
+    "name": "CHERIE",
+    "cat": "Gift Boxes",
+    "desc": "A charming cupcake gift box delicately finished with a signature pink ribbon, celebrating sweetness, femininity, and elegance.",
+    "price": 130,
+    "img": "cv_cherie",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_dream",
+    "name": "DREAM",
+    "cat": "Gift Boxes",
+    "desc": "An exquisite chiffon cake gift box wrapped with a signature pink ribbon, capturing the beauty of simplicity and thoughtful gifting.",
+    "price": 90,
+    "img": "cv_dream",
+    "signature": false,
+    "indicative": true
+  },
+  {
+    "id": "cv_treasure",
+    "name": "TREASURE",
+    "cat": "Gift Boxes",
+    "desc": "A sophisticated cheesecake gift box beautifully adorned with a signature pink ribbon, turning every indulgence into a memorable gift.",
+    "price": 150,
+    "img": "cv_treasure",
+    "signature": false,
+    "indicative": true
+  }
+]

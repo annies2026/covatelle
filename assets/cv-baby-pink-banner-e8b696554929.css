@@ -1,0 +1,31 @@
+
+/* COVATELLÉ signature blush palette. Homepage carousel only. */
+body.cv-home-v2 .original-banner #bannerLink{--cv-blush:#F8D6E1;--cv-baby:#FCE8EF;--cv-cream:#FFF5F8;--cv-rose:#98702D;--cv-gold:#C9A45C;}
+body.cv-home-v2 .original-banner #bannerLink.cv-photo-slide .cv-banner-copy{background:linear-gradient(90deg,#F6CDD9 0%,#F9DCE5 24%,#FBE4EDEB 33%,#FBE4EDA8 41%,#FCE8EF4D 49%,transparent 60%);}
+body.cv-home-v2 .original-banner #bannerLink.cv-product-promo .cv-banner-copy{background:linear-gradient(90deg,#F8D6E1F5 0%,#FCE8EFE8 29%,#FFF5F899 44%,#FFF5F800 70%);padding-left:4.2cqw;}
+body.cv-home-v2 #bannerLink:is(.cv-photo-slide,.cv-product-promo) #cvBannerKicker{color:#98702D;}
+body.cv-home-v2 #bannerLink:is(.cv-photo-slide,.cv-product-promo) #cvBannerTitle{color:#98702D;text-shadow:0 1px 0 #FFFFFF80;}
+body.cv-home-v2 #bannerLink:is(.cv-photo-slide,.cv-product-promo) #cvBannerDescription{color:#916627;}
+body.cv-home-v2 #bannerLink:is(.cv-photo-slide,.cv-product-promo) #cvBannerAction{color:#98702D;background:#FFF5F8;border:1px solid #C9A45C;box-shadow:0 2px 4px #9D694C20;}
+body.cv-home-v2 #bannerLink #cvBannerCountdown{color:#98702D;}
+/* Keep the real marble artwork visible without decorative frames. */
+
+body.cv-home-v2 .original-banner #bannerLink:not(.cv-photo-slide):not(.cv-product-promo) .cv-banner-copy{background:radial-gradient(ellipse at center,#FFF5F8EA 0%,#FCE8EFBB 40%,#F8D6E122 74%,transparent 100%);gap:.8cqw;padding:1.6cqw 7cqw;}
+body.cv-home-v2 #bannerLink:not(.cv-photo-slide):not(.cv-product-promo) #cvBannerTitle{color:#98702D;text-shadow:0 1px 0 #fff;}
+body.cv-home-v2 #bannerLink:not(.cv-photo-slide):not(.cv-product-promo) #cvBannerKicker{color:#98702D;}
+body.cv-home-v2 #bannerLink:not(.cv-photo-slide):not(.cv-product-promo) #cvBannerDescription{color:#916627;}
+body.cv-home-v2 #bannerLink:not(.cv-photo-slide):not(.cv-product-promo) #cvBannerAction{color:#98702D;background:#FFF5F8;border-color:#C9A45C;}
+body.cv-home-v2 #bannerLink:hover #cvBannerAction{background:#F6CDD9;color:#98702D;}
+
+@media(max-width:600px){
+body.cv-home-v2 .original-banner #bannerLink.cv-photo-slide .cv-banner-copy{background:linear-gradient(90deg,#F6CDD9 0%,#F9DCE5 31%,#FBE4EDEB 40%,#FBE4ED99 51%,transparent 66%);}
+body.cv-home-v2 .original-banner #bannerLink.cv-product-promo .cv-banner-copy{background:linear-gradient(90deg,#F8D6E1F5 0%,#FCE8EFE8 38%,#FFF5F870 52%,transparent 72%);padding-left:4.2cqw;}
+
+body.cv-home-v2 .original-banner #bannerLink:not(.cv-photo-slide):not(.cv-product-promo) .cv-banner-copy{gap:.6cqw;padding:1cqw 7cqw;}
+}
+
+/* Borderless carousel, antique-gold text on the retained baby-pink palette. */
+body.cv-home-v2 .original-banner{border:0!important;outline:0!important;box-shadow:none!important;}
+body.cv-home-v2 .original-banner #bannerLink{border:0!important;outline-offset:-3px;}
+body.cv-home-v2 .original-banner #bannerLink::after{content:none!important;display:none!important;}
+body.cv-home-v2 .original-banner #cvBannerCopy :is(#cvBannerKicker,#cvBannerTitle,#cvBannerDescription,#cvBannerAction,#cvBannerCountdown){color:#98702D!important;}

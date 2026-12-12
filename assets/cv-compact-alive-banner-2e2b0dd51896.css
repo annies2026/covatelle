@@ -1,0 +1,23 @@
+
+/* Original compact 4:1 banner geometry, all viewports. */
+body.cv-home-v2 .original-banner{width:min(calc(100% - 32px),1450px)!important;max-width:none!important;margin:16px auto 12px!important;min-height:0!important;border-radius:18px!important;}
+body.cv-home-v2 .original-banner #bannerLink{aspect-ratio:4/1!important;height:auto!important;min-height:0!important;max-height:none!important;}
+body.cv-home-v2 .original-banner #bannerLink.cv-photo-slide #bannerArt{object-fit:contain!important;object-position:center!important;aspect-ratio:4/1!important;}
+body.cv-home-v2 .original-banner #bannerLink #cvBannerAction{display:inline-flex;align-items:center;justify-content:center;transform-origin:center;animation:cvCtaHeartbeat 3.8s ease-in-out infinite!important;transition:background .2s,color .2s,border-color .2s,box-shadow .2s!important;will-change:transform;}
+body.cv-home-v2 .original-banner #bannerLink:is(:hover,:focus-visible,:active) #cvBannerAction{background:linear-gradient(145deg,#BD4378,#96335E)!important;border-color:#96335E!important;color:#fff!important;box-shadow:0 3px 10px #a33a6955!important;}
+@keyframes cvCtaHeartbeat{0%,62%,100%{transform:scale(1)} 69%{transform:scale(1.055)} 76%{transform:scale(1)} 83%{transform:scale(1.035)} 90%{transform:scale(1)}}
+/* Logo only: gentle motion and a travelling metallic sheen, without layout shift. */
+body.cv-home-v2 .top .brand img{transform-origin:50% 55%;animation:cvBowAlive 4.8s ease-in-out infinite!important;will-change:transform;}
+body.cv-home-v2 .top .brand b{background:linear-gradient(105deg,#986b30 24%,#b6843e 40%,#fff0bf 49%,#d7a857 56%,#986b30 68%);background-size:260% 100%;background-position:100% 50%;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:cvLogoShine 5.5s ease-in-out infinite!important;}
+@keyframes cvBowAlive{0%,100%{transform:translateY(0) rotate(-2deg) scale(1);filter:drop-shadow(0 1px 2px #b4874533)}50%{transform:translateY(-2px) rotate(3deg) scale(1.045);filter:drop-shadow(0 2px 5px #d5ab675e)}}
+@keyframes cvLogoShine{0%,25%{background-position:100% 50%}65%,100%{background-position:0% 50%}}
+@media(max-width:620px){body.cv-home-v2 .original-banner{width:calc(100% - 16px)!important;margin:10px auto 12px!important;border-radius:12px!important}}
+@media(max-width:600px){
+body.cv-home-v2 .original-banner #bannerLink .cv-banner-copy{gap:1.5px!important;padding:3px 3.5cqw!important;}
+body.cv-home-v2 #bannerLink #cvBannerKicker,body.cv-home-v2 #bannerLink #cvBannerDescription{display:none!important;}
+body.cv-home-v2 #bannerLink #cvBannerTitle{font-size:clamp(12px,3.9cqw,23px)!important;line-height:1.04!important;}
+body.cv-home-v2 #bannerLink:is(.cv-photo-slide,.cv-product-promo) #cvBannerTitle{max-width:58%!important;}
+body.cv-home-v2 #bannerLink #cvBannerAction{font-size:clamp(8px,2.3cqw,12px)!important;min-height:0!important;padding:3px 8px!important;line-height:1.05!important;}
+body.cv-home-v2 #bannerLink #cvBannerCountdown{font-size:clamp(7px,2cqw,11px)!important;line-height:1.08!important;white-space:normal!important;}
+body.cv-home-v2 #bannerLink.cv-product-promo #cvBannerCountdown{max-width:58%!important;}
+}

@@ -1,0 +1,5 @@
+
+@media (min-width:1001px) and (hover:hover) and (pointer:fine){
+  body[data-category="5"] .newshop #register{translate:0 -24px}
+  body[data-category="5"] .newshop #package{translate:0 -24px;scale:1.12;transform-origin:center bottom}
+}

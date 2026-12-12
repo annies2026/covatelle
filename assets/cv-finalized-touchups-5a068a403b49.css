@@ -1,0 +1,25 @@
+
+#cvStart{background:#f9d7da!important;color:#9d5a7a!important}
+html{background:#fff5f8 url("../assets/marble.webp") center/cover no-repeat fixed!important}body{background:transparent!important}
+.cv-banner-offer{display:none!important}
+.original-banner{overflow:hidden;border-radius:18px;background:transparent;box-shadow:none}
+.original-banner img{display:block;width:100%;height:auto;object-fit:cover}
+.cv-privilege-card{background:#fff!important;border-color:#efbfd0!important;box-shadow:0 12px 30px rgba(207,134,167,.16)!important}
+.cv-privilege-card:hover,.cv-privilege-card:focus-within{box-shadow:0 16px 34px rgba(221,124,165,.26)!important}
+.cv-privilege-detail{position:relative;margin-top:-10px;padding-top:18px;background:linear-gradient(180deg,rgba(255,250,252,.96),#fff);border-top:1px solid #f1d4dd}
+.cv-promo-tabs button:hover,.cv-promo-actions button:not(.gold):hover{background:#f7dce8!important;color:#8d4f68!important}
+.cv-promo-tabs button[aria-pressed=true]{background:#f7dce8!important;color:#8d4f68!important;border-color:#dea9bc!important}
+.checkout-grid{gap:14px!important;align-items:start}
+.modal{width:min(860px,100%)!important;padding:16px!important;background:#fffafc!important}
+.order-list{max-height:250px!important}
+.order-item{padding:8px!important}
+.mini-package.cv-actual-package{background:#fff7fa!important;border-color:#e7bfd0!important;border-radius:12px!important;padding:0!important}
+.mini-package.cv-actual-package:before,.mini-package.cv-actual-package:after{display:none!important}
+.mini-package.cv-actual-package img{width:100%!important;height:100%!important;object-fit:contain!important}
+#customerForm h3{margin-top:0}
+#customerForm .field input,#customerForm .field textarea,#customerForm select{padding:10px;border-radius:10px}
+#customerForm textarea[name=notes]{min-height:72px}
+#locationbtn{display:none!important}
+.export-grid{gap:8px!important}
+.export-grid button{min-height:38px!important}
+@media (max-width:800px){.checkout-grid{grid-template-columns:1fr!important}.modal{width:min(680px,100%)!important;padding:14px!important}.order-list{max-height:210px!important}.export-grid{grid-template-columns:1fr!important}}

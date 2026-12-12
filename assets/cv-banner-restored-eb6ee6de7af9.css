@@ -1,0 +1,5 @@
+
+.original-banner{width:min(100% - 32px,1450px)!important;max-width:none!important;margin:16px auto 12px!important;padding:0!important;border:1px solid #d5b47b!important;border-radius:18px!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;overflow:hidden!important;box-sizing:border-box}
+.original-banner #bannerLink{display:block!important;aspect-ratio:4/1!important;background:transparent!important;padding:0!important;margin:0!important}
+.original-banner #bannerArt{display:block!important;width:100%!important;height:100%!important;max-height:none!important;aspect-ratio:4/1!important;object-fit:fill!important;padding:0!important;margin:0!important;border-radius:0!important;background:transparent!important}
+@media(max-width:620px){.original-banner{width:calc(100% - 16px)!important;margin:10px auto 12px!important}}

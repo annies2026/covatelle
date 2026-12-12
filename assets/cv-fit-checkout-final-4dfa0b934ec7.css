@@ -1,0 +1,9 @@
+
+#customerForm .row:has(#method){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;align-items:start!important;margin:0!important}
+#customerForm .row:has(#method)>.field{display:grid!important;grid-template-rows:auto 46px!important;align-items:start!important;min-width:0!important;width:100%!important;margin:9px 0!important;gap:6px!important}
+#customerForm .row:has(#method) :is(input,select){display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;height:46px!important;min-height:46px!important;box-sizing:border-box!important;margin:0!important;line-height:normal!important;padding:10px!important;align-self:stretch!important}
+#customerForm #deliveryFields{min-width:0;max-width:100%;box-sizing:border-box}#customerForm #deliveryFields .wide{width:100%!important;max-width:100%!important;box-sizing:border-box;margin-inline:0!important}
+@media(max-width:380px){#customerForm .row:has(#method){grid-template-columns:1fr!important;gap:0!important}}
+.newshop #package.designated-pack #packContents .cup-fitted{height:100%;width:auto;max-width:100%;max-height:100%;flex:0 1 auto;aspect-ratio:1120/891}
+.newshop #package.designated-pack #packContents .cup-fitted.plate{aspect-ratio:1/1}
+.newshop #package #packContents .cup-fitted .cv-fit-piece,.order-item .designated-mini .cup-fitted .cv-fit-piece{position:absolute!important;bottom:auto!important;right:auto!important;max-width:none!important;max-height:none!important;object-position:center bottom!important;object-fit:contain!important;transform:translate(-50%,-100%)!important;filter:drop-shadow(0 1px 1px #63453235)!important}

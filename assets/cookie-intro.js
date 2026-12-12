@@ -1,0 +1,1 @@
+/* Ribbon video removed; the original ribbon loading sequence remains in the outer shell. */

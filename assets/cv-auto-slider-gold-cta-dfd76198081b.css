@@ -1,0 +1,13 @@
+
+/* Banner actions: champagne gold by default, baby pink on hover. */
+body.cv-home-v2 .original-banner #bannerLink #cvBannerAction{
+  background:linear-gradient(180deg,#F2DDA8 0%,#DDBA73 52%,#C9A45C 100%)!important;
+  border:1px solid #C9A45C!important;
+  color:#573B17!important;
+  box-shadow:0 2px 4px #9D694C24;
+  cursor:pointer;transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+body.cv-home-v2 .original-banner #bannerLink:is(:hover,:focus-visible,:active) #cvBannerAction{
+  background:#F8D6E1!important;border-color:#E3A9BD!important;color:#80551E!important;
+}
+@media not all{body.cv-home-v2 .original-banner #bannerLink #cvBannerAction{transition:none;}}

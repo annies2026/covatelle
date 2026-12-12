@@ -1,0 +1,11 @@
+
+html{background:#fff5f8 url("../assets/marble.webp") center/cover no-repeat!important}body[data-category="5"],body[data-category="5"] .newshop{background:transparent!important;box-shadow:none!important}
+body[data-category="5"] .worktop{background:#f9dedb url("../assets/shop/marble.webp") center bottom/100% 100% no-repeat!important;border-top:2px solid #d4af68!important;border-bottom:2px solid #d4af68!important;overflow:visible!important}
+body[data-category="5"] .cash-station,body[data-category="5"] .packing-station,body[data-category="5"] .control-station,body[data-category="5"] .cv-shop-footer{background:transparent!important}
+body[data-category="5"] .newshop .product .cake-art{width:92%!important;height:76%!important;bottom:23%!important;object-fit:contain!important;object-position:center bottom!important;filter:drop-shadow(0 3px 2px #50301b55)!important}
+body[data-category="5"] .newshop .nameplate{height:29%!important;bottom:0!important}body[data-category="5"] .newshop .nameplate b{font-size:clamp(8px,1.15cqw,16px)!important;letter-spacing:.03em}
+.cv-real-bread>img{object-fit:contain!important}.cv-real-bread .cv-bread-drop{position:absolute;left:12%;top:40%;width:76%;height:54%;object-fit:contain!important;object-position:center bottom;z-index:1;animation:cv-loaf-in .26s ease-out both}.cv-real-bread .cv-bread-film{z-index:2;opacity:.25;clip-path:inset(40% 0 0)}@keyframes cv-loaf-in{from{transform:translateY(-25%);opacity:0}to{transform:none;opacity:1}}
+body[data-category="5"] .mini-package.cv-actual-package{background:transparent!important;border:0!important}body[data-category="5"] .mini-package.cv-actual-package img{position:static!important;width:100%!important;height:100%!important;object-fit:contain!important}
+body[data-category="5"] #packingStatus{font-size:clamp(10px,1vw,14px)!important}body[data-category="5"] #package{min-width:120px}
+@media(max-width:620px){body[data-category="5"] .newshop .nameplate b{font-size:clamp(8px,2.3cqw,12px)!important}body[data-category="5"] .worktop{grid-template-columns:43% 57%!important}body[data-category="5"] .control-station{grid-column:1/-1}body[data-category="5"] .newshop .display{min-height:345px}body[data-category="5"] .newshop .product .cake-art{width:94%!important}}
+@media not all{.cv-real-bread .cv-bread-drop{animation:none}}

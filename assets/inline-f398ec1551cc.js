@@ -1,0 +1,1 @@
+try{document.getElementById('count').textContent=Object.values(JSON.parse(localStorage.getItem('covatelle-cake-cart-v1')||'{}')).reduce((a,b)=>a+Number(b||0),0)}catch{}

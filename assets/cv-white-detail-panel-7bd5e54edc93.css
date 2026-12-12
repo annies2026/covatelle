@@ -1,0 +1,16 @@
+
+/* Promo only: keep ribbon artwork transparent; white reveal panel. */
+#cvOfferGrid .cv-privilege-card.cv-reveal-promo{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;transform:none!important}
+#cvOfferGrid .cv-promo-toggle,#cvOfferGrid .cv-privilege-art{background:transparent!important;border:0!important;box-shadow:none!important}
+#cvOfferGrid .cv-promo-reveal-panel{width:92%;align-self:center;box-sizing:border-box;background:#fff!important;border:1px solid #dfc28d!important;border-radius:16px;box-shadow:0 3px 9px #90612d16!important;padding:0!important;overflow:hidden;isolation:isolate;margin-top:-10px!important}
+#cvOfferGrid .cv-promo-front{background:#fff!important;padding:12px 10px!important;gap:7px;z-index:0}
+#cvOfferGrid .cv-promo-front h3{margin:0;font:600 clamp(17px,1.65vw,21px)/1.2 Georgia,serif}
+#cvOfferGrid .cv-privilege-detail{background:#fff!important;border:0!important;border-top:2px solid #d4ad64!important;border-radius:0!important;padding:12px 12px 10px!important;margin:0!important;gap:6px;z-index:2;transform:translateY(102%);visibility:hidden;transition:transform .28s ease,visibility .28s;pointer-events:none}
+#cvOfferGrid .cv-privilege-detail h3{font:600 17px/1.2 Georgia,serif;margin:0}
+#cvOfferGrid .cv-privilege-detail p{font-size:12px;line-height:1.45}
+#cvOfferGrid .cv-privilege-detail small{font-size:11px;line-height:1.4}
+#cvOfferGrid .cv-promo-actions{gap:6px}
+#cvOfferGrid .cv-promo-actions button{font-size:11px;padding:7px 9px;min-height:36px}
+#cvOfferGrid .cv-reveal-promo.revealed .cv-privilege-detail,#cvOfferGrid .cv-reveal-promo:has(:focus-visible) .cv-privilege-detail{transform:translateY(0);visibility:visible;pointer-events:auto}
+@media(hover:hover) and (pointer:fine){#cvOfferGrid .cv-reveal-promo:hover .cv-privilege-detail{transform:translateY(0);visibility:visible;pointer-events:auto}}
+@media not all{#cvOfferGrid .cv-privilege-detail{transition:none!important}}
