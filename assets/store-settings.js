@@ -2,7 +2,7 @@
 window.CV_SETTINGS = {
   "season": "none",
   "announcement": "",
-  "contactUrl": "https://m.me/covatelle",
+  "contactUrl": "https://m.me/covatellecakes",
   "paymentInstructions": "Payment arrangements will be confirmed by the pastry chef. Do not send payment before confirmation.",
   "productOverrides": {},
   "privileges": [
